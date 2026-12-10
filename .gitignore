@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.local
+*.log
+dist/
+build/
+.DS_Store
+backend/keys/
+backend/*.traineddata
+deploy/node_modules/
+*.pem
